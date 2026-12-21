@@ -1,2 +1,18 @@
 # Egg-Counting-System
-An automated egg-counting system that uses computer vision to detect and count eggs in images and videos.
+# 🥚 AI Egg Counting & Monitoring System
+Mask R-CNN based egg detection and counting for factory automation.
+
+## Features
+- Upload **Image** or **Video**
+- AI detects each egg with **red mask** + **green bounding box**
+- **ROI Box** — only eggs entering the box are counted
+- **Live counter** during video processing
+- **Download** processed output
+
+## Setup
+
+### 1. Clone & Install
+```bash
+git clone https://github.com/YOUR_USERNAME/egg-counting-ai.git
+cd egg-counting-ai
+pip install -r requirements.txt
