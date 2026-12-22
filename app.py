@@ -197,7 +197,10 @@ if option == "🖼️ Image":
         file_bytes = np.asarray(bytearray(uploaded.read()), dtype=np.uint8)
         img = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
         img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
-        st.image(img_rgb, caption="Original", use_container_width=True)
+        st.image(img_rgb, caption="Original", channels="RGB", use_column_width=True)
+        st.write("Image type:", type(img_rgb).__name__)
+        st.write("Image shape:", getattr(img_rgb, "shape", None))
+        st.write("Image dtype:", getattr(img_rgb, "dtype", None))
 
         if st.button("🔍 PROCESS IMAGE"):
             with st.spinner("🥚 AI is detecting eggs... Please wait"):
