@@ -208,7 +208,7 @@ if option == "🖼️ Image":
 
             st.balloons()
             st.success(f"✅ Done! Detected **{count}** eggs.")
-            st.image(result_img, caption=f"Result: {count} Eggs", use_container_width=True)
+            st.image(result_img, caption=f"Result: {count} Eggs")
 
             result_bgr = cv2.cvtColor(result_img, cv2.COLOR_RGB2BGR)
             _, buf = cv2.imencode('.jpg', result_bgr)
