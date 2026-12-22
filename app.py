@@ -198,10 +198,7 @@ if option == "🖼️ Image":
         img = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
         img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
         st.image(img_rgb, caption="Original", channels="RGB", use_column_width=True)
-        st.write("Image type:", type(img_rgb).__name__)
-        st.write("Image shape:", getattr(img_rgb, "shape", None))
-        st.write("Image dtype:", getattr(img_rgb, "dtype", None))
-
+        
         if st.button("🔍 PROCESS IMAGE"):
             with st.spinner("🥚 AI is detecting eggs... Please wait"):
                 img_tensor = preprocess(img_rgb)
